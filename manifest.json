@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Organiser",
+  "version": "0.1.0",
+  "description": "Visual dashboard of all open tabs, grouped by window or Chrome tab group.",
+  "permissions": ["tabs", "tabGroups", "storage"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Open Tab Organiser"
+  }
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tab Organiser</title>
+    <link rel="stylesheet" href="dashboard.css" />
+  </head>
+  <body>
+    <header id="header">
+      <h1 class="title">Tab Organiser</h1>
+
+      <div class="mode-toggle" role="tablist" aria-label="View mode">
+        <button id="mode-window" class="mode-btn" role="tab">By Window</button>
+        <button id="mode-group" class="mode-btn" role="tab">By Group</button>
+      </div>
+
+      <input
+        id="search"
+        class="search"
+        type="search"
+        placeholder="Search tabs by title or URL…"
+        autocomplete="off"
+      />
+    </header>
+
+    <main id="main">
+      <section id="pinned" class="pinned-section" hidden>
+        <h2 class="section-heading">Pinned</h2>
+        <div id="pinned-list" class="tab-list"></div>
+      </section>
+
+      <div id="grid" class="grid"></div>
+    </main>
+
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>
